@@ -1,0 +1,23 @@
+# Marketing AI Agent - Dependencies
+
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiohttp>=3.9.0
+numpy>=1.24.0
+tqdm>=4.66.0
+urllib3>=2.0.0
+
+# Tavily Search API
+tavily-python>=0.3.0
+
+# Pydantic for data validation
+pydantic>=2.0.0
+
+# Web Interface
+gradio>=4.0.0
+
+# Optional: FastAPI for web API
+# fastapi>=0.109.0
+# uvicorn>=0.27.0
+
